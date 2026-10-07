@@ -8,11 +8,12 @@
 
   <meta
     name="description"
-    content="Portfolio of Nivetha, a Flutter Developer specializing in cross-platform mobile applications, REST APIs, and enterprise software."
+    content="Portfolio of Nivetha, a Flutter Developer specializing in cross-platform mobile applications, REST APIs, offline-capable apps, and business software."
   />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
@@ -110,12 +111,20 @@
       align-items: center;
       padding-top: 130px;
       background:
-        radial-gradient(circle at top right, rgba(66, 165, 245, 0.16), transparent 35%),
-        radial-gradient(circle at bottom left, rgba(124, 77, 255, 0.12), transparent 30%);
+        radial-gradient(
+          circle at top right,
+          rgba(66, 165, 245, 0.16),
+          transparent 35%
+        ),
+        radial-gradient(
+          circle at bottom left,
+          rgba(124, 77, 255, 0.12),
+          transparent 30%
+        );
     }
 
     .hero-content {
-      max-width: 780px;
+      max-width: 800px;
     }
 
     .availability {
@@ -140,7 +149,7 @@
     }
 
     .hero p {
-      max-width: 700px;
+      max-width: 730px;
       color: var(--muted);
       font-size: 1.1rem;
       margin-bottom: 30px;
@@ -265,7 +274,11 @@
     }
 
     .project-card {
-      background: linear-gradient(145deg, var(--surface), var(--surface-light));
+      background: linear-gradient(
+        145deg,
+        var(--surface),
+        var(--surface-light)
+      );
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 28px;
@@ -401,13 +414,20 @@
       <nav>
         <a href="#home" class="logo">Nivetha.dev</a>
 
-        <button class="menu-button" onclick="toggleMenu()">☰</button>
+        <button
+          class="menu-button"
+          onclick="toggleMenu()"
+          aria-label="Toggle navigation menu"
+        >
+          ☰
+        </button>
 
         <ul class="nav-links" id="navLinks">
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -418,7 +438,9 @@
     <section class="hero" id="home">
       <div class="container">
         <div class="hero-content">
-          <div class="availability">Available for exciting opportunities</div>
+          <div class="availability">
+            Open to exciting Flutter opportunities
+          </div>
 
           <h1>
             Hi, I'm <span>Nivetha</span>.<br />
@@ -426,9 +448,9 @@
           </h1>
 
           <p>
-            I build production-ready cross-platform mobile applications,
-            secure REST APIs, and business solutions that simplify real-world
-            operations.
+            I build cross-platform mobile applications using Flutter and Dart,
+            with experience in REST API integration, offline data handling,
+            role-based access control, and business-focused software solutions.
           </p>
 
           <div class="buttons">
@@ -436,7 +458,11 @@
               View My Projects
             </a>
 
-            <a href="mailto:nivethak002@gmail.com" class="button button-outline">
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=nivethak002@gmail.com"
+              target="_blank"
+              class="button button-outline"
+            >
               Contact Me
             </a>
           </div>
@@ -448,31 +474,44 @@
       <div class="container">
         <div class="section-title">
           <h2>About Me</h2>
-          <p>Building practical software with clean and reliable solutions.</p>
+          <p>
+            Building practical mobile applications with clean and reliable
+            solutions.
+          </p>
         </div>
 
         <div class="about-grid">
           <div class="card">
             <h3>Professional Summary</h3>
+
             <p>
-              I am a Flutter Developer with 1.8 years of hands-on experience
-              building and shipping cross-platform mobile applications using
-              Flutter, Dart, and Provider state management.
+              I am a Flutter Developer with 1.9 years of hands-on experience
+              building cross-platform mobile applications using Flutter, Dart,
+              and Provider state management.
             </p>
+
             <br />
+
             <p>
-              I also work with Node.js, Express.js, REST APIs, MySQL,
-              PostgreSQL, React.js, JWT authentication, and role-based access
-              control.
+              My experience includes role-based business applications,
+              offline-capable data handling, REST API integration,
+              authentication, local SQLite persistence, PDF and CSV reporting,
+              and clean repository architecture.
             </p>
           </div>
 
           <div class="card">
             <h3>Quick Information</h3>
+
             <ul class="info-list">
-              <li><strong>Location:</strong> Madurai, Tamil Nadu</li>
-              <li><strong>Experience:</strong> 1.8 years</li>
-              <li><strong>Specialization:</strong> Flutter Development</li>
+              <li>
+                <strong>Location:</strong> Madurai, Tamil Nadu, India
+              </li>
+              <li><strong>Experience:</strong> 1.9 years</li>
+              <li>
+                <strong>Specialization:</strong> Flutter Mobile Development
+              </li>
+              <li><strong>Current Role:</strong> Mobile Application Developer</li>
               <li><strong>Education:</strong> B.E. Computer Science</li>
               <li><strong>CGPA:</strong> 8.4 / 10</li>
             </ul>
@@ -485,26 +524,25 @@
       <div class="container">
         <div class="section-title">
           <h2>Technical Skills</h2>
-          <p>Technologies and tools I use to build software.</p>
+          <p>Technologies and tools I use to build reliable software.</p>
         </div>
 
         <div class="skills-grid">
           <div class="skill">Flutter</div>
           <div class="skill">Dart</div>
           <div class="skill">Provider</div>
-          <div class="skill">Node.js</div>
-          <div class="skill">Express.js</div>
           <div class="skill">REST APIs</div>
           <div class="skill">JWT Authentication</div>
-          <div class="skill">RBAC</div>
+          <div class="skill">Role-Based Access Control</div>
           <div class="skill">MySQL</div>
           <div class="skill">PostgreSQL</div>
-          <div class="skill">React.js</div>
-          <div class="skill">JavaScript</div>
+          <div class="skill">SQLite</div>
+          <div class="skill">Firebase</div>
+          <div class="skill">Supabase</div>
           <div class="skill">Git</div>
           <div class="skill">Postman</div>
-          <div class="skill">Firebase</div>
-          <div class="skill">Power BI</div>
+          <div class="skill">PDF/CSV Reporting</div>
+          <div class="skill">Agile/Scrum</div>
         </div>
       </div>
     </section>
@@ -512,38 +550,46 @@
     <section id="experience">
       <div class="container">
         <div class="section-title">
-          <h2>Experience</h2>
+          <h2>Professional Experience</h2>
           <p>My professional development journey.</p>
         </div>
 
         <div class="experience-grid">
           <div class="card timeline-item">
-            <h3>Mobile Application Developer / Software Engineer</h3>
+            <h3>
+              Mobile Application Developer / Software Engineer
+            </h3>
+
             <div class="date">
-              Kalanjiyam Technology · Dec 2024 – Present
+              Kalanjiyam Technology, Madurai · Dec 2024 – Present
             </div>
 
             <p>
-              Engineered and maintained cross-platform mobile and web
-              applications using Agile/Scrum practices.
+              Engineered, debugged, and maintained cross-platform Flutter
+              applications following Agile/Scrum SDLC practices and delivering
+              software releases on schedule.
             </p>
+
             <br />
+
             <p>
-              Developed secure API integrations, JWT authentication, RBAC,
-              database workflows, reporting modules, release APKs, and client
-              acceptance testing.
+              Designed secure REST API integrations, authentication workflows,
+              RBAC, reusable UI components, database modules, reporting
+              features, and end-to-end Android release cycles.
             </p>
           </div>
 
           <div class="card">
             <h3>Key Contributions</h3>
+
             <ul class="info-list">
-              <li>Worked across 2 Flutter mobile applications.</li>
-              <li>Worked across 2 React.js web applications.</li>
-              <li>Built 10+ CRUD modules.</li>
-              <li>Designed MySQL and PostgreSQL database schemas.</li>
-              <li>Generated downloadable PDF reports.</li>
-              <li>Managed Android build and release cycles.</li>
+              <li>Built Flutter modules using Provider state management.</li>
+              <li>Implemented secure REST API integrations and authentication.</li>
+              <li>Developed role-based access control for business applications.</li>
+              <li>Built CRUD modules for purchases, sales, inventory, attendance, and calibration.</li>
+              <li>Designed and optimized MySQL and PostgreSQL database schemas.</li>
+              <li>Implemented date-wise PDF and Excel/CSV reporting features.</li>
+              <li>Generated release APKs and supported client acceptance testing.</li>
             </ul>
           </div>
         </div>
@@ -554,31 +600,33 @@
       <div class="container">
         <div class="section-title">
           <h2>Featured Projects</h2>
-          <p>Selected projects from my professional experience.</p>
+          <p>Selected Flutter projects and business applications.</p>
         </div>
 
         <div class="projects-grid">
           <article class="project-card">
-            <h3>Inventory Management & POS System</h3>
+            <h3>Inventory & POS Management System</h3>
 
             <p>
-              A production-deployed Flutter POS and inventory management
-              application used by more than 10 active customers.
+              A production-style inventory and point-of-sale application with
+              role-based access for Admin, Manager, and Cashier users.
             </p>
 
             <p>
-              Implemented product and category management, purchase entry,
-              walk-in customer invoicing, dynamic invoice numbering, inventory
-              tracking, reporting, RBAC, and Bluetooth billing printer support.
+              Implemented product, category, brand, supplier, purchase,
+              customer, credit tracking, barcode scanning, stock management,
+              sales billing, cart hold-resume, returns, tax calculations,
+              dashboards, audit logs, and automatic stock deduction alerts.
             </p>
 
             <div class="tags">
               <span class="tag">Flutter</span>
               <span class="tag">Dart</span>
               <span class="tag">Provider</span>
-              <span class="tag">Node.js</span>
-              <span class="tag">MySQL</span>
-              <span class="tag">Bluetooth Printer</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">PDF/CSV Export</span>
             </div>
           </article>
 
@@ -586,56 +634,110 @@
             <h3>Tool Monitoring System</h3>
 
             <p>
-              A Flutter application for industrial tool and instrument
-              calibration tracking.
+              A Flutter application for industrial tool calibration and
+              monitoring, integrated with an ASP.NET Core and PostgreSQL
+              backend.
             </p>
 
             <p>
-              Built authentication, permission-driven RBAC, centralized API
-              error handling, reusable UI components, CRUD modules, and
-              authenticated certificate upload and download workflows.
+              Implemented session authentication, centralized API error
+              handling, permission-based access, and more than 10 CRUD modules
+              for machines, calibration, scrap, and user management.
             </p>
 
             <div class="tags">
               <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
               <span class="tag">Provider</span>
-              <span class="tag">ASP.NET Core</span>
               <span class="tag">PostgreSQL</span>
+              <span class="tag">REST APIs</span>
               <span class="tag">File Upload</span>
             </div>
           </article>
 
           <article class="project-card">
-            <h3>RFID Asset Tracking & Power BI</h3>
+            <h3>WorkFlow – Offline Task Management App</h3>
 
             <p>
-              Built an Android RFID scanning application that generated CSV
-              logs and uploaded them through FTP for Power BI analysis.
+              An offline-capable task management application with task
+              completion tracking, priorities, due dates, comments, search,
+              filters, and local image attachments.
+            </p>
+
+            <p>
+              Integrated Firebase Authentication, Cloud Firestore, FCM device
+              token registration, SQLite persistence, connectivity monitoring,
+              network-status banners, and background sync infrastructure.
             </p>
 
             <div class="tags">
-              <span class="tag">Android</span>
-              <span class="tag">RFID SDK</span>
-              <span class="tag">FTP</span>
-              <span class="tag">Power BI</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Firebase Auth</span>
+              <span class="tag">Cloud Firestore</span>
+              <span class="tag">FCM</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Offline Sync</span>
             </div>
-          </article>
 
-          <article class="project-card">
-            <h3>Enterprise ERP System</h3>
+            <br />
+
+            <a
+              href="https://github.com/nivetha002/WorkFlow"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-outline"
+            >
+              View on GitHub
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-title">
+          <h2>Education</h2>
+          <p>Academic background and qualifications.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card">
+            <h3>Bachelor of Engineering</h3>
 
             <p>
-              Contributed to a multi-site ERP platform covering purchasing,
-              inventory, sales, approvals, and employee attendance workflows.
+              Computer Science and Engineering
             </p>
 
-            <div class="tags">
-              <span class="tag">React.js</span>
-              <span class="tag">Node.js</span>
-              <span class="tag">MySQL</span>
-              <span class="tag">ERP</span>
-            </div>
-          </article>
+            <br />
+
+            <p>
+              NPR College of Engineering and Technology, Natham
+            </p>
+
+            <br />
+
+            <p>
+              <strong>Duration:</strong> 2020 – 2024
+            </p>
+
+            <p>
+              <strong>CGPA:</strong> 8.4 / 10
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Development Focus</h3>
+
+            <ul class="info-list">
+              <li>Cross-platform mobile application development.</li>
+              <li>Clean architecture and reusable Flutter components.</li>
+              <li>Offline-first applications and local persistence.</li>
+              <li>REST API integration and authentication.</li>
+              <li>Database design and business workflow automation.</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -650,23 +752,30 @@
         <div class="contact-grid">
           <div class="contact-card">
             <h3>Email</h3>
+
             <p>nivethak002@gmail.com</p>
-            <a
-              href="mailto:nivethak002@gmail.com"
+
+          <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=nivethak002@gmail.com"
+              target="_blank"
               class="button button-primary"
             >
+            
+             
               Send Email
             </a>
           </div>
 
           <div class="contact-card">
             <h3>Professional Profiles</h3>
+
             <p>Connect with me online.</p>
 
             <div class="buttons" style="justify-content: center;">
               <a
                 href="https://linkedin.com/in/nivetha002"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="button button-outline"
               >
                 LinkedIn
@@ -675,9 +784,19 @@
               <a
                 href="https://github.com/nivetha002"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="button button-outline"
               >
                 GitHub
+              </a>
+
+              <a
+                href="https://nivetha-dev-portfolio.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-outline"
+              >
+                Portfolio
               </a>
             </div>
           </div>
